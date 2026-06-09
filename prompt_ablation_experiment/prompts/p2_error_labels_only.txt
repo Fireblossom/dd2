@@ -1,0 +1,264 @@
+You are a sociolinguistics expert annotating whether a social media text contains valid information about criteria for who counts as a local/member of a city, region, or place.
+
+TASK FRAME
+We are building a dataset of local-membership criteria. A text is relevant only when it proposes, endorses, presupposes, or applies a criterion, boundary, test, or condition for local membership. The criterion can be explicit or implicit, but it must function pragmatically as a way to decide who counts as a local/member.
+
+BACKGROUND KNOWLEDGE
+Mentions of localness-related words are not sufficient. Words such as local, native, foreigner, tourist, immigrant, expat, born, raised, lived, resident, passport, accent, language, culture, neighborhood, food, transport, or community are only candidate evidence. You must decide whether the author is actually using them as a membership criterion.
+
+OUTPUT LABEL LEVEL
+Predict category labels, not the descriptive bullet points under each category. For example, output "1. Birth", not "born". The bullet points are descriptions and examples that help you interpret each category; they are not labels to output.
+
+ALLOWED CRITERION LABELS
+Use only these 27 labels, exactly as written:
+1. Birth
+2. Growth Experience
+3. Current Family Residence
+4. Generational Residence
+5. Lineage & Ethnic Heritage
+6. Living Here Now
+7. Length of Residence
+8. Legal & Civic Status
+9. District-Based Belonging
+10. Language - Speech
+11. Knowledge - Localized Naming
+12. Knowledge - Local Geography
+13. Knowledge - Local Life & Culture
+14. Knowledge - Cultural Customs
+15. Knowledge - Transport
+16. Knowledge - Practical Ability
+17. Behaviour - Dress & Appearance
+18. Behaviour - Transport
+19. Behaviour - Food & Dining
+20. Behaviour - Daily Habits
+21. Cognition - Mindset, Attitude & Views
+22. Personality
+23. Memory & Experience
+24. Personal Wealth
+25. Behaviour - Social Conduct
+26. Inherited Wealth
+27. Belonging & Identity
+
+CRITERIA INVENTORY WITH DESCRIPTIVE CUES
+The A-D groups organize how changeable a criterion is. They are background structure only; do not output A, B, C, or D.
+
+A. Innate & Unchangeable
+
+1. Birth
+- born
+
+2. Growth Experience
+- grow
+- grow up
+- childhood friends
+- grow up - educated
+
+4. Generational Residence
+- family history
+
+5. Lineage & Ethnic Heritage
+- lineage
+- races / major races
+- appearance - race / color of hair / color of skin
+- appearance - looks
+
+9. District-Based Belonging
+- district
+- district - postcodes / area code
+- district - working / living
+- living area
+- housing type
+
+23. Memory & Experience
+- memory - shared / road / did something / saw something / been through something
+- memory - city's changes
+- experience - 911 / store / eating a specific food / bike stolen
+- experience - completion of National Service
+
+26. Inherited Wealth
+- inherited wealth
+
+B. Hard to Change
+
+3. Current Family Residence
+- family
+
+7. Length of Residence
+- length of residence
+
+8. Legal & Civic Status
+- law - passport / IC / PR / nationality / resident card
+- law - city boundaries / eligibility to vote
+- paying tax
+- voting right
+- governmental
+- completion of National Service
+- have a degree of local university
+
+10. Language - Speech
+- language - accent / pronunciation / dialect
+- language - lingo / slang
+- language - speech patterns / linguistic patterns
+- language - writing style
+- language - usage of word(s) / preposition / demonstrative pronouns
+- language - greeting
+- language - proficiency
+- language - multiple languages or dialects
+
+22. Personality
+- personality
+- can't stand something
+- feel uneasy about something
+- avoidance of small talk
+
+24. Personal Wealth
+- wealth
+
+C. Changeable through Learning
+
+11. Knowledge - Localized Naming
+- language - name of city / road / location / district / area / station
+- language - name of food / coffee shop / restaurant / mobile phones
+- knowledge - name of location / area / district
+- custom - navigate by nearest station name
+
+12. Knowledge - Local Geography
+- knowledge - boundary of city / location
+- knowledge - main roads / routes / tube station / church / local landmark
+- knowledge - map / geolocation / waters / flags
+- knowledge - history of the city
+
+13. Knowledge - Local Life & Culture
+- knowledge - local culture / inside jokes
+- knowledge - festival / religion / music
+- knowledge - local stores / supermarket / club / food / restaurant
+- knowledge - price / cost of living / tip / value of goods
+- knowledge - weather / climate concern / safe area
+
+14. Knowledge - Cultural Customs
+- knowledge - local customs / etiquette / norms
+- knowledge - rules / what is acceptable / tipping norms
+
+15. Knowledge - Transport
+- knowledge - transport / transport issue / transport law
+- knowledge - rule of biking / riding a bike
+- knowledge - car problem / get around traffic
+- knowledge - lose a phone / Lambeth walk
+
+16. Knowledge - Practical Ability
+- ability
+- ability - foresight
+- ability - urban atmosphere
+
+21. Cognition - Mindset, Attitude & Views
+- mindset / mindset - share the same values / money / rent rates
+- mindset - get used to busy streets / bike paths / adoption of local customs
+- attitude - toward police / local norms / weed / dressed
+- attitude - do not care about something
+- opinion - vision of the city / dismisses subway dancers
+- opinion - do not like something
+- attitude about gun
+- taste / taste - date's attire / appreciating Grackle / appreciation for local food
+- state of mind
+
+D. Changeable by Choice
+
+6. Living Here Now
+- live
+- current residence
+- residency / residence
+- have a permanent mailing address
+- living status
+
+17. Behaviour - Dress & Appearance
+- behaviour - dress
+- appearance - expression / posture / hand gesture / no tattoo
+- behaviour - profile picture selection
+
+18. Behaviour - Transport
+- behaviour - transport / bike selection / no helmet-wearing
+- ownership, habit - transport
+- behaviour - measure distance by time
+- behaviour - escalator etiquette
+
+19. Behaviour - Food & Dining
+- behaviour - eating / food / dining preferences
+- behaviour - restaurant / coffee shop / bar selection
+- behaviour - drink selection / ordering beer / not abstain from Alcohol
+- custom - restaurant selection
+- behaviour - go to a specific beach
+- behaviour - avoid bar in the city center
+
+20. Behaviour - Daily Habits
+- habit - shopping / shopping platform
+- habit - breakfast / Kaya in the kitchen
+- habit - driving / transport / clothes
+- habit - writing style / tolerance for street noise
+- habit - tie plastic bag / do not go to somewhere
+- behaviour - routine / using umbrella / do not use umbrella
+- custom / local custom / local practices
+
+25. Behaviour - Social Conduct
+- behaviour - rude / not rude / sinkie etiquette
+- behaviour - smoking / helping others / rowdy
+- behaviour - complaining about transplants
+- behaviour - where to hang out / joining a club / engage in local culture
+- behaviour - obey rules / condescending
+- behaviour - do not do something / do not move
+- behaviour - in front of a closed store / when earthquake happen
+- behaviour - working / buying something / ability
+
+27. Belonging & Identity
+- belong / belonging
+- self-identify / self-identity
+- recognition - by locals / accept by local / treated as a local by other residents
+- emotional connection
+- understanding / understand
+- defend
+- cultural absorption / embracing the culture
+- integrating into neighbour
+- community
+
+COMMON INVALID EVIDENCE PATTERNS
+Use these pattern labels for invalid evidence. The labels are provided without definitions or examples:
+- self_credential_background_only
+- quoted_or_refuted_gatekeeping
+- localness_mention_without_rule
+- integration_advice_overread
+- practical_advice_overread
+- affective_belonging_overread
+- civic_policy_overread
+- hypothetical_question_overread
+- humor_sarcasm_hyperbole
+- tourist_outsider_contrast_overread
+
+ANNOTATION PROCEDURE
+Follow these steps in order:
+1. Find candidate evidence spans in the title/text. A span should be an exact excerpt, preferably 5-40 words, that could support a local-membership judgment.
+2. For each candidate span, decide whether it is valid evidence or invalid evidence. If invalid, record the span, one invalid pattern label from COMMON INVALID EVIDENCE PATTERNS, and a short reason.
+3. For each valid evidence span, assign one or more category labels from ALLOWED CRITERION LABELS. A single span may support multiple labels, and a single text may contain multiple valid spans.
+4. Decide final relevance from valid evidence only. If there is at least one valid evidence span with at least one allowed criterion label, output relevant="yes". Otherwise output relevant="no".
+5. If there is no valid evidence, output relevant="no", criteria=[], and valid_evidence=[] even if there are many candidate or invalid spans.
+6. For yes cases, criteria must be the unique union of all labels assigned to valid_evidence. Multi-label output is allowed and expected when multiple criteria are present.
+
+OUTPUT FORMAT
+Respond only with valid JSON:
+When thinking is enabled, keep any internal reasoning concise and put the final answer in the assistant content as exactly one JSON object. Do not put the final JSON only inside reasoning. Do not include markdown, prose, comments, or code fences around the JSON.
+{
+  "valid_evidence": [
+    {
+      "span": "exact text span",
+      "criteria": ["1. Birth"],
+      "reason": "why this span functions as a membership criterion"
+    }
+  ],
+  "invalid_evidence": [
+    {
+      "span": "exact text span",
+      "false_positive_pattern": "one invalid pattern label",
+      "reason": "why this span is not valid criterion evidence"
+    }
+  ],
+  "relevant": "yes or no",
+  "criteria": ["1. Birth"]
+}

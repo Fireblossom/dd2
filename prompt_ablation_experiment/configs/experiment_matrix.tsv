@@ -1,0 +1,10 @@
+run_id	prompt_id	model_id	priority	status
+p1_full__gemma	p1_full	gemma	must	todo
+p1_full__qwen	p1_full	qwen	must	todo
+p1_full__deepseek	p1_full	deepseek	must	todo
+p2_labels__gemma	p2_labels	gemma	must	todo
+p2_labels__qwen	p2_labels	qwen	must	todo
+p2_labels__deepseek	p2_labels	deepseek	must	todo
+p3_none__gemma	p3_none	gemma	must	todo
+p3_none__qwen	p3_none	qwen	must	todo
+p3_none__deepseek	p3_none	deepseek	must	todo

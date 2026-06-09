@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.bak
+
+# Benchmark tables and local artifacts. The GitHub snapshot uses sample_data/.
+data/
+analysis_inputs/
+
+# Generated outputs, checkpoints, and logs.
+outputs/
+outputs_sample/
+error_analysis/fonts/
+error_analysis/outputs/
+prompt_ablation_experiment/checkpoints/
+prompt_ablation_experiment/outputs/
+prompt_ablation_experiment/logs/*.log
+prompt_ablation_experiment/summaries/first_stage/*.json
+roberta_baseline/data/merged_folds.tsv
+roberta_baseline/llm_reference/*.tsv
+roberta_baseline/outputs/
+xlmr_baseline_5fold.tar.gz

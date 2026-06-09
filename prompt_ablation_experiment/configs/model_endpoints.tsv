@@ -1,0 +1,4 @@
+model_id	model_name	url	vllm_model	thinking	response_format	max_tokens_default
+gemma	Gemma	http://localhost:7999/v1/chat/completions	google/gemma-4-31B-it	true	json_object	4096
+qwen	Qwen	http://localhost:8000/v1/chat/completions	Qwen/Qwen3.6-27B	true	json_object	4096
+deepseek	DeepSeek	http://localhost:8001/v1/chat/completions	deepseek-ai/DeepSeek-V4-Flash	true	json_object	4096

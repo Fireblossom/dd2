@@ -1,0 +1,28 @@
+label_id	label	tier	tier_name
+1	1. Birth	A	Ascribed
+2	2. Growth Experience	A	Ascribed
+3	3. Current Family Residence	B	Durable
+4	4. Generational Residence	A	Ascribed
+5	5. Lineage & Ethnic Heritage	A	Ascribed
+6	6. Living Here Now	D	Practice-based
+7	7. Length of Residence	B	Durable
+8	8. Legal & Civic Status	B	Durable
+9	9. District-Based Belonging	A	Ascribed
+10	10. Language - Speech	B	Durable
+11	11. Knowledge - Localized Naming	C	Learnable
+12	12. Knowledge - Local Geography	C	Learnable
+13	13. Knowledge - Local Life & Culture	C	Learnable
+14	14. Knowledge - Cultural Customs	C	Learnable
+15	15. Knowledge - Transport	C	Learnable
+16	16. Knowledge - Practical Ability	C	Learnable
+17	17. Behaviour - Dress & Appearance	D	Practice-based
+18	18. Behaviour - Transport	D	Practice-based
+19	19. Behaviour - Food & Dining	D	Practice-based
+20	20. Behaviour - Daily Habits	D	Practice-based
+21	21. Cognition - Mindset, Attitude & Views	C	Learnable
+22	22. Personality	B	Durable
+23	23. Memory & Experience	A	Ascribed
+24	24. Personal Wealth	B	Durable
+25	25. Behaviour - Social Conduct	D	Practice-based
+26	26. Inherited Wealth	A	Ascribed
+27	27. Belonging & Identity	D	Practice-based

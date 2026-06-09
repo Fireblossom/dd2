@@ -1,0 +1,4 @@
+prompt_id	prompt_file	condition	error_guidance
+p1_full	prompts/p1_full_error_guidance.txt	Full Error Guidance	common false-positive patterns with explanations
+p2_labels	prompts/p2_error_labels_only.txt	Error Labels Only	common false-positive pattern labels without explanations
+p3_none	prompts/p3_no_error_guidance.txt	No Error Guidance	no predefined false-positive pattern inventory

@@ -1,0 +1,21 @@
+city	rows	positive	negative	labels_27
+Amsterdam	10	7	3	1. Birth; 5. Lineage & Ethnic Heritage; 6. Living Here Now; 10. Language - Speech; 19. Behaviour - Food & Dining; 20. Behaviour - Daily Habits; 25. Behaviour - Social Conduct; 27. Belonging & Identity
+Austin	10	7	3	1. Birth; 2. Growth Experience; 9. District-Based Belonging; 10. Language - Speech; 23. Memory & Experience
+Barcelona	10	7	3	10. Language - Speech; 11. Knowledge - Localized Naming; 13. Knowledge - Local Life & Culture; 21. Cognition - Mindset, Attitude & Views; 25. Behaviour - Social Conduct
+Beijing	10	7	3	4. Generational Residence; 9. District-Based Belonging; 10. Language - Speech; 21. Cognition - Mindset, Attitude & Views; 26. Inherited Wealth
+Guangzhou	10	7	3	1. Birth; 2. Growth Experience; 4. Generational Residence; 9. District-Based Belonging; 10. Language - Speech
+Munich	10	7	3	1. Birth; 2. Growth Experience; 10. Language - Speech; 17. Behaviour - Dress & Appearance; 19. Behaviour - Food & Dining
+Shanghai	10	7	3	2. Growth Experience; 4. Generational Residence; 6. Living Here Now; 10. Language - Speech; 11. Knowledge - Localized Naming; 21. Cognition - Mindset, Attitude & Views; 22. Personality; 25. Behaviour - Social Conduct; 27. Belonging & Identity
+Shenzhen	10	7	3	4. Generational Residence; 8. Legal & Civic Status; 10. Language - Speech; 18. Behaviour - Transport; 26. Inherited Wealth
+Tokyo	10	7	3	12. Knowledge - Local Geography; 13. Knowledge - Local Life & Culture; 17. Behaviour - Dress & Appearance; 22. Personality; 25. Behaviour - Social Conduct
+berlin	10	7	3	1. Birth; 2. Growth Experience; 4. Generational Residence; 10. Language - Speech; 13. Knowledge - Local Life & Culture; 18. Behaviour - Transport; 20. Behaviour - Daily Habits; 21. Cognition - Mindset, Attitude & Views; 25. Behaviour - Social Conduct
+brisbane	10	7	3	1. Birth; 2. Growth Experience; 4. Generational Residence; 6. Living Here Now; 12. Knowledge - Local Geography; 13. Knowledge - Local Life & Culture; 18. Behaviour - Transport; 27. Belonging & Identity
+london	10	7	3	1. Birth; 2. Growth Experience; 4. Generational Residence; 7. Length of Residence; 9. District-Based Belonging; 18. Behaviour - Transport
+melbourne	10	7	3	7. Length of Residence; 9. District-Based Belonging; 10. Language - Speech; 11. Knowledge - Localized Naming; 14. Knowledge - Cultural Customs
+nyc	10	7	3	1. Birth; 2. Growth Experience; 9. District-Based Belonging; 11. Knowledge - Localized Naming; 20. Behaviour - Daily Habits; 22. Personality; 23. Memory & Experience; 25. Behaviour - Social Conduct
+paris	10	7	3	9. District-Based Belonging; 15. Knowledge - Transport; 19. Behaviour - Food & Dining; 21. Cognition - Mindset, Attitude & Views; 23. Memory & Experience; 25. Behaviour - Social Conduct
+perth	10	7	3	2. Growth Experience; 4. Generational Residence; 6. Living Here Now; 7. Length of Residence; 9. District-Based Belonging; 13. Knowledge - Local Life & Culture; 27. Belonging & Identity
+sanfrancisco	10	7	3	1. Birth; 2. Growth Experience; 10. Language - Speech; 18. Behaviour - Transport
+singapore	10	7	3	1. Birth; 2. Growth Experience; 8. Legal & Civic Status; 9. District-Based Belonging; 10. Language - Speech; 25. Behaviour - Social Conduct; 27. Belonging & Identity
+sydney	10	7	3	1. Birth; 2. Growth Experience; 7. Length of Residence; 9. District-Based Belonging; 13. Knowledge - Local Life & Culture; 18. Behaviour - Transport
+vancouver	10	7	3	1. Birth; 2. Growth Experience; 9. District-Based Belonging; 12. Knowledge - Local Geography; 13. Knowledge - Local Life & Culture; 17. Behaviour - Dress & Appearance

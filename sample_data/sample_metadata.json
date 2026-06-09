@@ -1,0 +1,10 @@
+{
+  "source": "<external benchmark source>",
+  "rows": 200,
+  "cities": 20,
+  "positives_per_city": 7,
+  "negatives_per_city": 3,
+  "seed": 42,
+  "selection": "fixed-seed stratified random sample by city and relevance; not intended for prevalence estimates",
+  "privacy_processing": "URLs replaced with [URL]; source ids replaced by short hashes"
+}
